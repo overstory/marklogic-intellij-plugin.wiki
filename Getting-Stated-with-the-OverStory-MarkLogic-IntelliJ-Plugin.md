@@ -1,0 +1,1 @@
+This is a placeholder page that will contain information about how to setup and start using the XQuery plugin for IntelliJ with an integral MarkLogic debugger.
