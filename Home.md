@@ -6,9 +6,9 @@ This fork is sponsored by MarkLogic and adds several new features, notable debug
 * [Getting Started](Getting-Stated-with-the-OverStory-MarkLogic-IntelliJ-Plugin)
 * Screencast Videos
 * [Roadmap](Roadmap)
-* Useful Links
-* Contributing
-* Credits
+* [Useful Links](Useful-Links)
+* [Contributing](Contributing)
+* [Credits](Credits)
 
 ***
-[Ron Hitchens](mailto:ron@overstory.co.uk)
+June 2017 [Ron Hitchens](mailto:ron@overstory.co.uk), OverStory Ltd
