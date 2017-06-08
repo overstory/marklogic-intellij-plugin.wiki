@@ -5,8 +5,10 @@ This fork is sponsored by MarkLogic and adds several new features, notable debug
 
 * [Getting Started](Getting-Stated-with-the-OverStory-MarkLogic-IntelliJ-Plugin)
 * Screencast Videos
-* [Roadmap]
+* [Roadmap](Roadmap)
 * Useful Links
 * Contributing
 * Credits
 
+***
+[Ron Hitchens](mailto:ron@overstory.co.uk)
