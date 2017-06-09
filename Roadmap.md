@@ -15,15 +15,18 @@ Features planned but not yet implemented
 * Searchable API function docs from a popup or menu item to lookup functions not (yet) referenced in the source.
 * Finer grained selection and display of breakpoints in the source
 * Provide Run Configurations to invoke XRay tests against XQuery code in the project
-* Better display modes for output: structured, non text-based, collapsible XML display, etc
+* Better display modes for output: structured, non text-based, collapsible XML display, triples, etc
 * Better display of variables (structure, color, hierarchy, etc)
 * Better bundled and context-sensitive documentation
 * More robust cleanup.  Current implementation does not have a chance to cleanup state when run/debug processes are terminated.
 
 Desirable features:
 
-* Handling of non-XDM output types (RDF, JSON, tables, etc) [XCC limits this t the moment
-* Complete access to the documents in the downloadable MarkLogic documentation bundle, including PDF guides and others.
+* Browsing and editing of content in MarkLogic
+* Display of log output from requests
+* Handling of non-XDM output types (RDF, JSON, tables, etc) (XCC limits this at the moment)
+* Complete access to all the documents in the downloadable MarkLogic documentation bundle, including PDF guides and others, in context.
 * XQJ compatibility.
 * Compatibility with additional testing frameworks and tools.
 * Support for running and debugging Javascript code on MarkLogic (Note: This plugin is XQuery language specific.  Different plugin(s) support Javascript, those may need to be changed or forked.)
+* Better rendering of XML and HTML, clickable links, etc
