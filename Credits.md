@@ -1,6 +1,8 @@
 This code fork/Github project was done by [Ron Hitchens](mailto:ron@overstory.co.uk) of [OverStory Ltd](http://overstory.co.uk).  It adds MarkLogic-specific features, most notably live debugging on MarkLogic from IntelliJ.
 So far, Ron has written all the code in this fork.
 
+Thanks to [MarkLogic Corporation](http://marklogic.com) for sponsoring this project.
+
 Thanks to Justin Makeig and Dave Cassell of MarkLogic for championing and getting some initial funding to support this project.
 
 Tremendous thanks go to [Grzegorz Ligas](https://github.com/ligasgr), who is the creator of the very solid
