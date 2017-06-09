@@ -5,6 +5,7 @@ This fork is sponsored by MarkLogic and adds several new features, notable debug
 
 * [Getting Started](Getting-Stated)
 * [Debugging XQuery](Debugging-XQuery)
+* Screenshots
 * Screencast Videos
 * [Roadmap](Roadmap)
 * [Useful Links](Useful-Links)
