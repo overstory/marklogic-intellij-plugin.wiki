@@ -23,6 +23,7 @@ Features planned but not yet implemented
 Desirable features:
 
 * Browsing and editing of content in MarkLogic
+* Import/export/update QConsole workspaces
 * Display of log output from requests
 * Handling of non-XDM output types (RDF, JSON, tables, etc) (XCC limits this at the moment)
 * Complete access to all the documents in the downloadable MarkLogic documentation bundle, including PDF guides and others, in context.
