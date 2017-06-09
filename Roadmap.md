@@ -11,6 +11,7 @@ Features planned but not yet implemented
 
 * Identify and "grab" a running request in MarkLogic for debugging.
 * Profiling requests and providing structured, sortable results.
+  * This should include activating the little-used Profile button in the Run group
 * Searchable API function docs from a popup or menu item to lookup functions not (yet) referenced in the source.
 * Finer grained selection and display of breakpoints in the source
 * Provide Run Configurations to invoke XRay tests against XQuery code in the project
@@ -22,6 +23,7 @@ Features planned but not yet implemented
 Desirable features:
 
 * Handling of non-XDM output types (RDF, JSON, tables, etc) [XCC limits this t the moment
+* Complete access to the documents in the downloadable MarkLogic documentation bundle, including PDF guides and others.
 * XQJ compatibility.
 * Compatibility with additional testing frameworks and tools.
 * Support for running and debugging Javascript code on MarkLogic (Note: This plugin is XQuery language specific.  Different plugin(s) support Javascript, those may need to be changed or forked.)
