@@ -21,6 +21,10 @@ To build and run the code locally, do the following:
 * Clicking the green Run triangle should cause a new instance of IntelliJ to be launched which will have the current state of the plugin installed in it.
 * Edit/Run/repeat as needed.
 
+**Note**: To build a bundled zip file containing the plugin, which can be installed into an instance of IntelliJ, you need to build it with Gradle.  Selecting the Build > Prepare Plugin Module ... menu item will ***not*** build a valid plugin bundle.  The one it produces will be missing some important dependencies.
+
+To build a plugin bundle, on the command line run ```./gradlew dist```.  This will produce a zip file in the subdirectory ```build/distributions/marklogic-intellij-plugin.zip```.  This is the file that can be loaded into IntelliJ by using the Preferences > Plugins > Install Plugin From Disk dialog.
+
 If you want to make independent changes to the code and submit them to this project, you can create a Pull Request on GitHub.  We strongly urge you to contact us before undertaking any significant work.
 
 June 2017, [Ron Hitchens (ron@overstory.co.uk)](mailto:ron@overstory.co.uk)
