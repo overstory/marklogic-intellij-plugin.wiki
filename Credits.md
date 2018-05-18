@@ -3,7 +3,7 @@ So far, Ron has written all the code in this fork.
 
 Thanks to [MarkLogic Corporation](http://marklogic.com) for sponsoring this project.
 
-Thanks to Justin Makeig and Dave Cassell of MarkLogic for championing and getting some initial funding to support this project.
+Thanks to Justin Makeig and Dave Cassel of MarkLogic for championing and getting some initial funding to support this project.
 
 Tremendous thanks go to [Grzegorz Ligas](https://github.com/ligasgr), who is the creator of the very solid
 [XQuery Support](https://github.com/ligasgr/intellij-xquery) plugin, from which this project was forked.  It provides
