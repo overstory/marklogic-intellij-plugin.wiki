@@ -6,13 +6,13 @@ Features Currently implemented:
 * Debug an XQuery main module, which may import library modules, when the IntelliJ source is mapped to the MarkLogic appserver.
 * Debug an XQuery request by capturing a named appserver.
 * Provide popup (Quick Documentation) API information within the API.
+* Searchable API function docs from menu item to lookup functions not (yet) referenced in the source.
 
 Features planned but not yet implemented
 
 * Identify and "grab" a running request in MarkLogic for debugging.
 * Profiling requests and providing structured, sortable results.
   * This should include activating the little-used Profile button in the Run group
-* Searchable API function docs from a popup or menu item to lookup functions not (yet) referenced in the source.
 * Finer grained selection and display of breakpoints in the source
 * Provide Run Configurations to invoke XRay tests against XQuery code in the project
 * Better display modes for output: structured, non text-based, collapsible XML display, triples, etc
