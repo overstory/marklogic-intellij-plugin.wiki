@@ -5,7 +5,7 @@ This fork is sponsored by MarkLogic and adds several new features, notable debug
 
 * [Getting Started](Getting-Stated)
 * [Debugging XQuery](Debugging-XQuery)
-* [Pro Tip For Including MarkLogic Modules](MarkLogicModules)
+* [Pro Tip For Resolving MarkLogic Modules](MarkLogicModules)
 * [Screenshots](Screenshots)
 * [Screencast Videos](Screencast-Videos)
 * [Roadmap](Roadmap)
